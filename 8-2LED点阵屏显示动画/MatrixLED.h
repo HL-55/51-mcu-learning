@@ -1,0 +1,6 @@
+#ifndef __MATRIX_LED_H__
+#define __MATRIX_LED_H__
+void MatrixLED_ShowData(unsigned char Column,Data);
+void MatrixLED_Init();
+
+#endif

@@ -1,0 +1,31 @@
+# Keil 编译产物
+*.hex
+*.bin
+*.lst
+*.obj
+*.o
+*.d
+*.crf
+*.axf
+*.lnp
+*.map
+*.htm
+*.dep
+*.bak
+*.iex
+*.sct
+*.m51
+*.build_log.htm
+
+# Keil 生成目录
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.uvgui.*
+*.uvopt
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
